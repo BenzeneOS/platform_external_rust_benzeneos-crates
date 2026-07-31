@@ -1,0 +1,10 @@
+--- Android.bp
++++ Android.bp
+@@ -20,6 +20,7 @@ rust_library {
+     cargo_pkg_version: "0.3.0",
+     crate_root: "src/lib.rs",
+     edition: "2024",
++    rustlibs: ["liblibc"],
+     apex_available: [
+         "//apex_available:platform",
+         "//apex_available:anyapex",

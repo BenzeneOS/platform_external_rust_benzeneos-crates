@@ -1,0 +1,15 @@
+{
+  "features": [
+    "subtle"
+  ],
+  "run_cargo": false,
+  "package": {
+    "ctutils": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

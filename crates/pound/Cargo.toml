@@ -1,0 +1,32 @@
+[package]
+name                 = "pound"
+version              = "0.1.6"
+description          = "low footprint, derive-first CLI parser"
+keywords             = [ "cli", "args", "argparse", "derive", "command-line" ]
+categories           = [ "command-line-interface" ]
+authors              = [ "atagen" ]
+edition              = "2024"
+license              = "EUPL-1.2"
+repository           = "https://github.com/manic-systems/climax"
+
+[features]
+default = [ "std", "help", "derive" ]
+std = [  ]
+help = [ "pound-derive?/help" ]
+derive = [ "dep:pound-derive" ]
+
+[dependencies]
+pound-derive = { version = "0.1.6", path = "../pound-derive", optional = true }
+
+[[example]]
+name              = "grab"
+required-features = [ "derive" ]
+
+[[example]]
+name              = "vault"
+required-features = [ "derive" ]
+
+[[example]]
+name              = "introspect"
+required-features = [ "derive" ]
+

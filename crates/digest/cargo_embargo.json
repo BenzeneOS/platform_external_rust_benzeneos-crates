@@ -1,0 +1,17 @@
+{
+  "features": [
+    "block-api",
+    "default",
+    "mac"
+  ],
+  "run_cargo": false,
+  "package": {
+    "digest": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

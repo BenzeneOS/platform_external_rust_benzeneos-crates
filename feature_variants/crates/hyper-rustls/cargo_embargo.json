@@ -1,0 +1,25 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_hyper-rustls_license": "external_rust_crates_hyper-rustls_ring_license",
+    "libhyper_rustls": "libhyper_rustls_ring",
+    "librustls": "librustls_ring",
+    "libtokio_rustls": "libtokio_rustls_ring"
+  },
+  "features": [
+    "http1",
+    "ring",
+    "tls12",
+    "webpki-roots",
+    "webpki-tokio"
+  ],
+  "run_cargo": false,
+  "package": {
+    "hyper-rustls": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

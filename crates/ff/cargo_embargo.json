@@ -1,0 +1,16 @@
+{
+  "module_name_overrides": {
+    "librand_core": "librand_core-0.10"
+  },
+  "features": [],
+  "run_cargo": false,
+  "package": {
+    "ff": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

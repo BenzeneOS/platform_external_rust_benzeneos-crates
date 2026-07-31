@@ -1,0 +1,21 @@
+{
+  "module_name_overrides": {
+    "librand_core": "librand_core-0.10"
+  },
+  "features": [
+    "hybrid-array",
+    "rand_core",
+    "subtle",
+    "zeroize"
+  ],
+  "run_cargo": false,
+  "package": {
+    "crypto-bigint": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

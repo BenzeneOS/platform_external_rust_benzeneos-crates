@@ -1,0 +1,17 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_rand_core_license": "external_rust_crates_rand_core-0.10_license",
+    "librand_core": "librand_core-0.10"
+  },
+  "features": [],
+  "run_cargo": false,
+  "package": {
+    "rand_core": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

@@ -1,0 +1,21 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_tokio-rustls_license": "external_rust_crates_tokio-rustls_ring_license",
+    "librustls": "librustls_ring",
+    "libtokio_rustls": "libtokio_rustls_ring"
+  },
+  "features": [
+    "ring",
+    "tls12"
+  ],
+  "run_cargo": false,
+  "package": {
+    "tokio-rustls": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

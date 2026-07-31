@@ -1,0 +1,33 @@
+package {
+    default_applicable_licenses: ["external_rust_crates_pound_license"],
+}
+
+license {
+    name: "external_rust_crates_pound_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-EUPL-1.2"],
+    license_text: ["LICENSE"],
+}
+
+rust_library {
+    name: "libpound",
+    crate_name: "pound",
+    cargo_env_compat: true,
+    cargo_pkg_version: "0.1.6",
+    crate_root: "src/lib.rs",
+    edition: "2024",
+    features: [
+        "default",
+        "derive",
+        "help",
+        "std",
+    ],
+    proc_macros: ["libpound_derive"],
+    apex_available: [
+        "//apex_available:platform",
+        "//apex_available:anyapex",
+    ],
+    product_available: true,
+    vendor_available: true,
+    min_sdk_version: "29",
+}

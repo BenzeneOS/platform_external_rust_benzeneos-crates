@@ -1,0 +1,13 @@
+{
+  "features": [],
+  "run_cargo": false,
+  "package": {
+    "urlencoding": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

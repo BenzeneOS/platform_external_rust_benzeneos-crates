@@ -1,0 +1,15 @@
+{
+  "features": [
+    "hazmat"
+  ],
+  "run_cargo": true,
+  "package": {
+    "polyval": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

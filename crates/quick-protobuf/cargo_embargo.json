@@ -1,0 +1,15 @@
+{
+  "features": [
+    "default"
+  ],
+  "run_cargo": false,
+  "package": {
+    "quick-protobuf": {
+      "host_supported": false,
+      "license_text": [
+        "Cargo.toml"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

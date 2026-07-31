@@ -1,0 +1,16 @@
+{
+  "features": [
+    "block-buffer",
+    "stream-wrapper"
+  ],
+  "run_cargo": false,
+  "package": {
+    "cipher": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

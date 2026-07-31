@@ -1,0 +1,16 @@
+{
+  "features": [
+    "aes",
+    "alloc"
+  ],
+  "run_cargo": false,
+  "package": {
+    "aes-gcm": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

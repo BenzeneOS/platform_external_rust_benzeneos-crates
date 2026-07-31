@@ -1,0 +1,25 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_sec1_license": "external_rust_crates_sec1-0.8_license",
+    "libder": "libder-0.8",
+    "libsec1": "libsec1-0.8"
+  },
+  "features": [
+    "ctutils",
+    "default",
+    "der",
+    "point",
+    "subtle",
+    "zeroize"
+  ],
+  "run_cargo": false,
+  "package": {
+    "sec1": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

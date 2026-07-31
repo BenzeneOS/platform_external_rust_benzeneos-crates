@@ -1,0 +1,25 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_rustls-webpki_license": "external_rust_crates_rustls-webpki_ring_license",
+    "libwebpki": "libwebpki_ring"
+  },
+  "features": [
+    "ring",
+    "std"
+  ],
+  "run_cargo": false,
+  "package": {
+    "rustls-webpki": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE"
+      ],
+      "patch": "patches/Android.bp.patch",
+      "srcs": [
+        "src/**/*.rs",
+        "src/data/*.der"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

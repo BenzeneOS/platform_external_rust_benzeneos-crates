@@ -1,0 +1,17 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_const-oid_license": "external_rust_crates_const-oid-0.10_license",
+    "libconst_oid": "libconst_oid-0.10"
+  },
+  "features": [],
+  "run_cargo": false,
+  "package": {
+    "const-oid": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

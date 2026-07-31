@@ -1,0 +1,23 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_reqwest_license": "external_rust_crates_reqwest_ring_license",
+    "libhyper_rustls": "libhyper_rustls_ring",
+    "libreqwest": "libreqwest_ring",
+    "librustls": "librustls_ring",
+    "libtokio_rustls": "libtokio_rustls_ring"
+  },
+  "features": [
+    "json",
+    "rustls-tls"
+  ],
+  "run_cargo": true,
+  "package": {
+    "reqwest": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

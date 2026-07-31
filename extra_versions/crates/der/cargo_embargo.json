@@ -1,0 +1,21 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_der_license": "external_rust_crates_der-0.8_license",
+    "libconst_oid": "libconst_oid-0.10",
+    "libder": "libder-0.8"
+  },
+  "features": [
+    "oid",
+    "zeroize"
+  ],
+  "run_cargo": false,
+  "package": {
+    "der": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

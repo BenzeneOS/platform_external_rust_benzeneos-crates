@@ -1,0 +1,13 @@
+{
+  "features": [],
+  "run_cargo": false,
+  "package": {
+    "zmij": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-MIT"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

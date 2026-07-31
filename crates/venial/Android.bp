@@ -1,0 +1,25 @@
+package {
+    default_applicable_licenses: ["external_rust_crates_venial_license"],
+}
+
+license {
+    name: "external_rust_crates_venial_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-MIT"],
+    license_text: ["LICENSE"],
+}
+
+rust_library_host {
+    name: "libvenial",
+    host_cross_supported: false,
+    crate_name: "venial",
+    cargo_env_compat: true,
+    cargo_pkg_version: "0.6.1",
+    crate_root: "src/lib.rs",
+    edition: "2021",
+    rustlibs: [
+        "libproc_macro2",
+        "libquote",
+    ],
+    compile_multilib: "first",
+}

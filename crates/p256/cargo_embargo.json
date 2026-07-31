@@ -1,0 +1,15 @@
+{
+  "features": [
+    "ecdh"
+  ],
+  "run_cargo": false,
+  "package": {
+    "p256": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}
