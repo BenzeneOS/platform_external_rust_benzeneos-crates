@@ -1,6 +1,8 @@
 {
   "module_name_overrides": {
-    "librand_core": "librand_core-0.10"
+    "librand_core": "librand_core-0.10",
+    "external_rust_crates_crypto-common_license": "external_rust_crates_crypto-common-0.2_license",
+    "libcrypto_common": "libcrypto_common-0.2"
   },
   "features": [
     "rand_core"

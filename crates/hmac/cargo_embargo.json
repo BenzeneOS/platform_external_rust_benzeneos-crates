@@ -1,4 +1,7 @@
 {
+  "module_name_overrides": {
+    "libdigest": "libdigest-0.11"
+  },
   "features": [],
   "run_cargo": false,
   "package": {

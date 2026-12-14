@@ -1,4 +1,8 @@
 {
+  "module_name_overrides": {
+    "libcrypto_common": "libcrypto_common-0.2",
+    "libblock_buffer": "libblock_buffer-0.12"
+  },
   "features": [
     "block-buffer",
     "stream-wrapper"

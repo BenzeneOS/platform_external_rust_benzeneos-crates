@@ -1,4 +1,8 @@
 {
+  "module_name_overrides": {
+    "external_rust_crates_typenum_license": "external_rust_crates_typenum_const_generics_license",
+    "libtypenum": "libtypenum_const_generics"
+  },
   "features": [
     "const-generics"
   ],

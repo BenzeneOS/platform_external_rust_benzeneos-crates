@@ -26,7 +26,7 @@ rust_library {
     ],
     rustlibs: [
         "libsubtle",
-        "libtypenum",
+        "libtypenum_const_generics",
         "libzeroize",
     ],
     apex_available: [

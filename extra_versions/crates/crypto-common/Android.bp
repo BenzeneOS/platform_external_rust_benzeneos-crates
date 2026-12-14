@@ -2,24 +2,29 @@
 // Do not modify this file because the changes will be overridden on upgrade.
 
 package {
-    default_applicable_licenses: ["external_rust_crates_zmij_license"],
+    default_applicable_licenses: ["external_rust_crates_crypto-common-0.2_license"],
     default_team: "trendy_team_android_rust",
 }
 
 license {
-    name: "external_rust_crates_zmij_license",
+    name: "external_rust_crates_crypto-common-0.2_license",
     visibility: [":__subpackages__"],
-    license_kinds: ["SPDX-license-identifier-MIT"],
-    license_text: ["LICENSE-MIT"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: ["LICENSE-APACHE"],
 }
 
 rust_library {
-    name: "libzmij",
-    crate_name: "zmij",
+    name: "libcrypto_common-0.2",
+    crate_name: "crypto_common",
     cargo_env_compat: true,
-    cargo_pkg_version: "1.0.14",
+    cargo_pkg_version: "0.2.2",
     crate_root: "src/lib.rs",
-    edition: "2021",
+    edition: "2024",
+    features: ["rand_core"],
+    rustlibs: [
+        "libhybrid_array",
+        "librand_core-0.10",
+    ],
     apex_available: [
         "//apex_available:platform",
         "//apex_available:anyapex",

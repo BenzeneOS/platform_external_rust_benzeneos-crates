@@ -22,7 +22,7 @@ rust_library {
     edition: "2024",
     features: ["alloc"],
     rustlibs: [
-        "libcrypto_common",
+        "libcrypto_common-0.2",
         "libinout",
     ],
     aliases: ["crypto_common:common"],

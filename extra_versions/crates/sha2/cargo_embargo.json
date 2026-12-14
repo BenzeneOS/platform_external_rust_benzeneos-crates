@@ -1,4 +1,9 @@
 {
+  "module_name_overrides": {
+    "external_rust_crates_sha2_license": "external_rust_crates_sha2-0.11_license",
+    "libsha2": "libsha2-0.11",
+    "libdigest": "libdigest-0.11"
+  },
   "features": [],
   "run_cargo": true,
   "package": {

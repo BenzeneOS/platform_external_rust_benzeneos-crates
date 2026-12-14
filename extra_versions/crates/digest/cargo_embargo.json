@@ -1,0 +1,23 @@
+{
+  "module_name_overrides": {
+    "external_rust_crates_digest_license": "external_rust_crates_digest-0.11_license",
+    "libdigest": "libdigest-0.11",
+    "libcrypto_common": "libcrypto_common-0.2",
+    "libblock_buffer": "libblock_buffer-0.12"
+  },
+  "features": [
+    "block-api",
+    "default",
+    "mac"
+  ],
+  "run_cargo": false,
+  "package": {
+    "digest": {
+      "host_supported": false,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "min_sdk_version": "29"
+}

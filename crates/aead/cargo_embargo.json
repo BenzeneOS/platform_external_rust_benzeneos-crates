@@ -1,4 +1,7 @@
 {
+  "module_name_overrides": {
+    "libcrypto_common": "libcrypto_common-0.2"
+  },
   "features": [
     "alloc"
   ],

@@ -1,4 +1,7 @@
 {
+  "module_name_overrides": {
+    "libtypenum": "libtypenum_const_generics"
+  },
   "features": [
     "subtle",
     "zeroize"

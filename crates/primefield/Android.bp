@@ -22,7 +22,7 @@ rust_library {
     edition: "2024",
     rustlibs: [
         "libcrypto_bigint",
-        "libcrypto_common",
+        "libcrypto_common-0.2",
         "libff",
         "librand_core-0.10",
         "libsubtle",

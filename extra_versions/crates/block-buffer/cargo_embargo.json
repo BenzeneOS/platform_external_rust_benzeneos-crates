@@ -1,4 +1,8 @@
 {
+  "module_name_overrides": {
+    "external_rust_crates_block-buffer_license": "external_rust_crates_block-buffer-0.12_license",
+    "libblock_buffer": "libblock_buffer-0.12"
+  },
   "features": [],
   "run_cargo": false,
   "package": {

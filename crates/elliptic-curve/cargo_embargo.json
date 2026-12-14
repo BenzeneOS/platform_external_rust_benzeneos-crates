@@ -1,7 +1,9 @@
 {
   "module_name_overrides": {
     "librand_core": "librand_core-0.10",
-    "libsec1": "libsec1-0.8"
+    "libsec1": "libsec1-0.8",
+    "libdigest": "libdigest-0.11",
+    "libcrypto_common": "libcrypto_common-0.2"
   },
   "features": [
     "arithmetic",

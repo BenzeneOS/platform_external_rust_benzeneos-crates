@@ -25,8 +25,8 @@ rust_library {
         "stream-wrapper",
     ],
     rustlibs: [
-        "libblock_buffer",
-        "libcrypto_common",
+        "libblock_buffer-0.12",
+        "libcrypto_common-0.2",
         "libinout",
     ],
     aliases: ["crypto_common:common"],
